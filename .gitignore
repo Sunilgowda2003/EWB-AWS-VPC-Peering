@@ -1,0 +1,16 @@
+
+# AWS private keys and credentials
+*.pem
+*.ppk
+.aws/
+credentials
+config
+
+# Sensitive environment files
+.env
+.env.*
+!.env.example
+
+# System files
+.DS_Store
+Thumbs.db
